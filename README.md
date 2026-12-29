@@ -12,4 +12,4 @@ preparing for suanfa qimokaoshi
 
 | 编号 | 题目 | 类型 | 思路关键词 | 代码 |
 | --- | --- | --- | --- | --- |
-| 01 | 列出连通集（无向图 DFS / BFS） | DFS + BFS | 邻接矩阵存图 + 按编号递增遍历连通分量 | [01-dfs-bfs.cpp](./01-dfs-bfs.cpp) |
+| 01 | 列出连通集（无向图 DFS / BFS） | DFS + BFS | 邻接矩阵存图 + 按编号递增遍历连通分量 | [1.dfs+bfs.cpp](./1.dfs+bfs.cpp) |
